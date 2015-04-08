@@ -4,4 +4,6 @@ The Stratosphere Testing Framework (stf) is a network security research framewor
 
 Please see the Stratosphere Project web site: [Stratosphere Project](https://stratosphereips.org)
 
- 
+# Some of the documentation files you can read are
+- The [README](https://github.com/stratosphereips/StratosphereTestingFramework/tree/develop)
+- The [labels explanation](https://github.com/stratosphereips/StratosphereTestingFramework/blob/develop/doc/labels.md) 
